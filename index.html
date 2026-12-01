@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dakuon, Handakuon & Yoon (Hiragana & Katakana)</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f6f9;
+      color: #222;
+      padding: 20px 8px;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .sheet {
+      background-color: #ffffff;
+      border-radius: 10px;
+      padding: 22px 12px;
+      margin-bottom: 28px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    h2 {
+      text-align: center;
+      font-size: clamp(1.05rem, 3.8vw, 1.4rem);
+      margin-bottom: 16px;
+      color: #1a1a1a;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    /* Grid 5 kolom untuk Dakuon / Handakuon */
+    .grid-5 {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      border-top: 1.5px solid #555;
+      border-left: 1.5px solid #555;
+    }
+
+    /* Grid 6 kolom untuk Yoon */
+    .grid-6 {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      border-top: 1.5px solid #555;
+      border-left: 1.5px solid #555;
+    }
+
+    .kana-cell {
+      border-right: 1.5px solid #555;
+      border-bottom: 1.5px solid #555;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 8px 5px 5px;
+      min-height: 66px;
+      aspect-ratio: 1 / 1.05;
+      background-color: #fff;
+      transition: background-color 0.2s ease;
+    }
+
+    .kana-cell:hover {
+      background-color: #f0f7ff;
+    }
+
+    .kana-char {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      white-space: nowrap;
+      font-family: "Hiragino Kaku Gothic Pro", "Yu Gothic", "Meiryo", sans-serif;
+      font-size: clamp(1.45rem, 5.2vw, 2.7rem);
+      line-height: 1.1;
+      font-weight: 500;
+      color: #111;
+    }
+
+    /* Penyesuaian ukuran huruf gabungan (2 karakter) pada tabel Yoon agar tetap muat 1 baris */
+    .grid-6 .kana-cell {
+      padding: 6px 3px 4px;
+      min-height: 60px;
+    }
+
+    .grid-6 .kana-char {
+      font-size: clamp(1.05rem, 3.8vw, 2.1rem);
+    }
+
+    .romaji {
+      align-self: flex-start;
+      font-size: clamp(0.62rem, 2.2vw, 0.85rem);
+      line-height: 1.1;
+      color: #555;
+      font-weight: 600;
+      margin-top: 3px;
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        padding: 0;
+      }
+      .sheet {
+        box-shadow: none;
+        page-break-after: always;
+        margin-bottom: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- 1. DAKUON / HANDAKUON HIRAGANA -->
+    <section class="sheet">
+      <h2>Dakuon / Handakuon Hiragana</h2>
+      <div class="grid-5">
+        <!-- Baris Ga -->
+        <div class="kana-cell"><span class="kana-char">が</span><span class="romaji">GA</span></div>
+        <div class="kana-cell"><span class="kana-char">ぎ</span><span class="romaji">GI</span></div>
+        <div class="kana-cell"><span class="kana-char">ぐ</span><span class="romaji">GU</span></div>
+        <div class="kana-cell"><span class="kana-char">げ</span><span class="romaji">GE</span></div>
+        <div class="kana-cell"><span class="kana-char">ご</span><span class="romaji">GO</span></div>
+
+        <!-- Baris Da -->
+        <div class="kana-cell"><span class="kana-char">だ</span><span class="romaji">DA</span></div>
+        <div class="kana-cell"><span class="kana-char">ぢ</span><span class="romaji">JI</span></div>
+        <div class="kana-cell"><span class="kana-char">づ</span><span class="romaji">DZU</span></div>
+        <div class="kana-cell"><span class="kana-char">で</span><span class="romaji">DE</span></div>
+        <div class="kana-cell"><span class="kana-char">ど</span><span class="romaji">DO</span></div>
+
+        <!-- Baris Za -->
+        <div class="kana-cell"><span class="kana-char">ざ</span><span class="romaji">ZA</span></div>
+        <div class="kana-cell"><span class="kana-char">じ</span><span class="romaji">JI</span></div>
+        <div class="kana-cell"><span class="kana-char">ず</span><span class="romaji">ZU</span></div>
+        <div class="kana-cell"><span class="kana-char">ぜ</span><span class="romaji">ZE</span></div>
+        <div class="kana-cell"><span class="kana-char">ぞ</span><span class="romaji">ZO</span></div>
+
+        <!-- Baris Ba -->
+        <div class="kana-cell"><span class="kana-char">ば</span><span class="romaji">BA</span></div>
+        <div class="kana-cell"><span class="kana-char">び</span><span class="romaji">BI</span></div>
+        <div class="kana-cell"><span class="kana-char">ぶ</span><span class="romaji">BU</span></div>
+        <div class="kana-cell"><span class="kana-char">べ</span><span class="romaji">BE</span></div>
+        <div class="kana-cell"><span class="kana-char">ぼ</span><span class="romaji">BO</span></div>
+
+        <!-- Baris Pa -->
+        <div class="kana-cell"><span class="kana-char">ぱ</span><span class="romaji">PA</span></div>
+        <div class="kana-cell"><span class="kana-char">ぴ</span><span class="romaji">PI</span></div>
+        <div class="kana-cell"><span class="kana-char">ぷ</span><span class="romaji">PU</span></div>
+        <div class="kana-cell"><span class="kana-char">ぺ</span><span class="romaji">PE</span></div>
+        <div class="kana-cell"><span class="kana-char">ぽ</span><span class="romaji">PO</span></div>
+      </div>
+    </section>
+
+    <!-- 2. YOON HIRAGANA -->
+    <section class="sheet">
+      <h2>Yoon Hiragana</h2>
+      <div class="grid-6">
+        <!-- Baris 1 -->
+        <div class="kana-cell"><span class="kana-char">きゃ</span><span class="romaji">KYA</span></div>
+        <div class="kana-cell"><span class="kana-char">きゅ</span><span class="romaji">KYU</span></div>
+        <div class="kana-cell"><span class="kana-char">きょ</span><span class="romaji">KYO</span></div>
+        <div class="kana-cell"><span class="kana-char">りゃ</span><span class="romaji">RYA</span></div>
+        <div class="kana-cell"><span class="kana-char">りゅ</span><span class="romaji">RYU</span></div>
+        <div class="kana-cell"><span class="kana-char">りょ</span><span class="romaji">RYO</span></div>
+
+        <!-- Baris 2 -->
+        <div class="kana-cell"><span class="kana-char">ちゃ</span><span class="romaji">CHA</span></div>
+        <div class="kana-cell"><span class="kana-char">ちゅ</span><span class="romaji">CHU</span></div>
+        <div class="kana-cell"><span class="kana-char">ちょ</span><span class="romaji">CHO</span></div>
+        <div class="kana-cell"><span class="kana-char">ぎゃ</span><span class="romaji">GYA</span></div>
+        <div class="kana-cell"><span class="kana-char">ぎゅ</span><span class="romaji">GYU</span></div>
+        <div class="kana-cell"><span class="kana-char">ぎょ</span><span class="romaji">GYO</span></div>
+
+        <!-- Baris 3 -->
+        <div class="kana-cell"><span class="kana-char">しゃ</span><span class="romaji">SHA</span></div>
+        <div class="kana-cell"><span class="kana-char">しゅ</span><span class="romaji">SHU</span></div>
+        <div class="kana-cell"><span class="kana-char">しょ</span><span class="romaji">SHO</span></div>
+        <div class="kana-cell"><span class="kana-char">じゃ</span><span class="romaji">JA</span></div>
+        <div class="kana-cell"><span class="kana-char">じゅ</span><span class="romaji">JU</span></div>
+        <div class="kana-cell"><span class="kana-char">じょ</span><span class="romaji">JO</span></div>
+
+        <!-- Baris 4 -->
+        <div class="kana-cell"><span class="kana-char">にゃ</span><span class="romaji">NYA</span></div>
+        <div class="kana-cell"><span class="kana-char">にゅ</span><span class="romaji">NYU</span></div>
+        <div class="kana-cell"><span class="kana-char">にょ</span><span class="romaji">NYO</span></div>
+        <div class="kana-cell"><span class="kana-char">ぢゃ</span><span class="romaji">JA</span></div>
+        <div class="kana-cell"><span class="kana-char">ぢゅ</span><span class="romaji">JU</span></div>
+        <div class="kana-cell"><span class="kana-char">ぢょ</span><span class="romaji">JO</span></div>
+
+        <!-- Baris 5 -->
+        <div class="kana-cell"><span class="kana-char">ひゃ</span><span class="romaji">HYA</span></div>
+        <div class="kana-cell"><span class="kana-char">ひゅ</span><span class="romaji">HYU</span></div>
+        <div class="kana-cell"><span class="kana-char">ひょ</span><span class="romaji">HYO</span></div>
+        <div class="kana-cell"><span class="kana-char">びゃ</span><span class="romaji">BYA</span></div>
+        <div class="kana-cell"><span class="kana-char">びゅ</span><span class="romaji">BYU</span></div>
+        <div class="kana-cell"><span class="kana-char">びょ</span><span class="romaji">BYO</span></div>
+
+        <!-- Baris 6 -->
+        <div class="kana-cell"><span class="kana-char">みゃ</span><span class="romaji">MYA</span></div>
+        <div class="kana-cell"><span class="kana-char">みゅ</span><span class="romaji">MYU</span></div>
+        <div class="kana-cell"><span class="kana-char">みょ</span><span class="romaji">MYO</span></div>
+        <div class="kana-cell"><span class="kana-char">ぴゃ</span><span class="romaji">PYA</span></div>
+        <div class="kana-cell"><span class="kana-char">ぴゅ</span><span class="romaji">PYU</span></div>
+        <div class="kana-cell"><span class="kana-char">ぴょ</span><span class="romaji">PYO</span></div>
+      </div>
+    </section>
+
+    <!-- 3. DAKUON / HANDAKUON KATAKANA -->
+    <section class="sheet">
+      <h2>Dakuon / Handakuon Katakana</h2>
+      <div class="grid-5">
+        <!-- Baris Ga -->
+        <div class="kana-cell"><span class="kana-char">ガ</span><span class="romaji">GA</span></div>
+        <div class="kana-cell"><span class="kana-char">ギ</span><span class="romaji">GI</span></div>
+        <div class="kana-cell"><span class="kana-char">グ</span><span class="romaji">GU</span></div>
+        <div class="kana-cell"><span class="kana-char">ゲ</span><span class="romaji">GE</span></div>
+        <div class="kana-cell"><span class="kana-char">ゴ</span><span class="romaji">GO</span></div>
+
+        <!-- Baris Da -->
+        <div class="kana-cell"><span class="kana-char">ダ</span><span class="romaji">DA</span></div>
+        <div class="kana-cell"><span class="kana-char">ヂ</span><span class="romaji">JI</span></div>
+        <div class="kana-cell"><span class="kana-char">ヅ</span><span class="romaji">DZU</span></div>
+        <div class="kana-cell"><span class="kana-char">デ</span><span class="romaji">DE</span></div>
+        <div class="kana-cell"><span class="kana-char">ド</span><span class="romaji">DO</span></div>
+
+        <!-- Baris Za -->
+        <div class="kana-cell"><span class="kana-char">ザ</span><span class="romaji">ZA</span></div>
+        <div class="kana-cell"><span class="kana-char">ジ</span><span class="romaji">JI</span></div>
+        <div class="kana-cell"><span class="kana-char">ズ</span><span class="romaji">ZU</span></div>
+        <div class="kana-cell"><span class="kana-char">ゼ</span><span class="romaji">ZE</span></div>
+        <div class="kana-cell"><span class="kana-char">ゾ</span><span class="romaji">ZO</span></div>
+
+        <!-- Baris Ba -->
+        <div class="kana-cell"><span class="kana-char">バ</span><span class="romaji">BA</span></div>
+        <div class="kana-cell"><span class="kana-char">ビ</span><span class="romaji">BI</span></div>
+        <div class="kana-cell"><span class="kana-char">ブ</span><span class="romaji">BU</span></div>
+        <div class="kana-cell"><span class="kana-char">ベ</span><span class="romaji">BE</span></div>
+        <div class="kana-cell"><span class="kana-char">ボ</span><span class="romaji">BO</span></div>
+
+        <!-- Baris Pa -->
+        <div class="kana-cell"><span class="kana-char">パ</span><span class="romaji">PA</span></div>
+        <div class="kana-cell"><span class="kana-char">ピ</span><span class="romaji">PI</span></div>
+        <div class="kana-cell"><span class="kana-char">プ</span><span class="romaji">PU</span></div>
+        <div class="kana-cell"><span class="kana-char">ペ</span><span class="romaji">PE</span></div>
+        <div class="kana-cell"><span class="kana-char">ポ</span><span class="romaji">PO</span></div>
+      </div>
+    </section>
+
+    <!-- 4. YOON KATAKANA -->
+    <section class="sheet">
+      <h2>Yoon Katakana</h2>
+      <div class="grid-6">
+        <!-- Baris 1 -->
+        <div class="kana-cell"><span class="kana-char">キャ</span><span class="romaji">KYA</span></div>
+        <div class="kana-cell"><span class="kana-char">キュ</span><span class="romaji">KYU</span></div>
+        <div class="kana-cell"><span class="kana-char">キョ</span><span class="romaji">KYO</span></div>
+        <div class="kana-cell"><span class="kana-char">リャ</span><span class="romaji">RYA</span></div>
+        <div class="kana-cell"><span class="kana-char">リュ</span><span class="romaji">RYU</span></div>
+        <div class="kana-cell"><span class="kana-char">リョ</span><span class="romaji">RYO</span></div>
+
+        <!-- Baris 2 -->
+        <div class="kana-cell"><span class="kana-char">チャ</span><span class="romaji">CHA</span></div>
+        <div class="kana-cell"><span class="kana-char">チュ</span><span class="romaji">CHU</span></div>
+        <div class="kana-cell"><span class="kana-char">チョ</span><span class="romaji">CHO</span></div>
+        <div class="kana-cell"><span class="kana-char">ギャ</span><span class="romaji">GYA</span></div>
+        <div class="kana-cell"><span class="kana-char">ギュ</span><span class="romaji">GYU</span></div>
+        <div class="kana-cell"><span class="kana-char">ギョ</span><span class="romaji">GYO</span></div>
+
+        <!-- Baris 3 -->
+        <div class="kana-cell"><span class="kana-char">シャ</span><span class="romaji">SHA</span></div>
+        <div class="kana-cell"><span class="kana-char">シュ</span><span class="romaji">SHU</span></div>
+        <div class="kana-cell"><span class="kana-char">ショ</span><span class="romaji">SHO</span></div>
+        <div class="kana-cell"><span class="kana-char">ジャ</span><span class="romaji">JA</span></div>
+        <div class="kana-cell"><span class="kana-char">ジュ</span><span class="romaji">JU</span></div>
+        <div class="kana-cell"><span class="kana-char">ジョ</span><span class="romaji">JO</span></div>
+
+        <!-- Baris 4 -->
+        <div class="kana-cell"><span class="kana-char">ニャ</span><span class="romaji">NYA</span></div>
+        <div class="kana-cell"><span class="kana-char">ニュ</span><span class="romaji">NYU</span></div>
+        <div class="kana-cell"><span class="kana-char">ニョ</span><span class="romaji">NYO</span></div>
+        <div class="kana-cell"><span class="kana-char">ヂャ</span><span class="romaji">JA</span></div>
+        <div class="kana-cell"><span class="kana-char">ヂュ</span><span class="romaji">JU</span></div>
+        <div class="kana-cell"><span class="kana-char">ヂョ</span><span class="romaji">JO</span></div>
+
+        <!-- Baris 5 -->
+        <div class="kana-cell"><span class="kana-char">ヒャ</span><span class="romaji">HYA</span></div>
+        <div class="kana-cell"><span class="kana-char">ヒュ</span><span class="romaji">HYU</span></div>
+        <div class="kana-cell"><span class="kana-char">ヒョ</span><span class="romaji">HYO</span></div>
+        <div class="kana-cell"><span class="kana-char">ビャ</span><span class="romaji">BYA</span></div>
+        <div class="kana-cell"><span class="kana-char">ビュ</span><span class="romaji">BYU</span></div>
+        <div class="kana-cell"><span class="kana-char">ビョ</span><span class="romaji">BYO</span></div>
+
+        <!-- Baris 6 (sesuai lembar kerja dari KYA sampai RYO) -->
+        <div class="kana-cell"><span class="kana-char">キャ</span><span class="romaji">KYA</span></div>
+        <div class="kana-cell"><span class="kana-char">キュ</span><span class="romaji">KYU</span></div>
+        <div class="kana-cell"><span class="kana-char">キョ</span><span class="romaji">KYO</span></div>
+        <div class="kana-cell"><span class="kana-char">リャ</span><span class="romaji">RYA</span></div>
+        <div class="kana-cell"><span class="kana-char">リュ</span><span class="romaji">RYU</span></div>
+        <div class="kana-cell"><span class="kana-char">リョ</span><span class="romaji">RYO</span></div>
+      </div>
+    </section>
+
+  </div>
+
+</body>
+</html>
